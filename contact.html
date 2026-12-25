@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Your Kavya Naik</h1>
+            <p class="subtitle">Contact Me</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="biodata.html">Bio-data</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container grid-2">
+        <section class="card">
+            <h2>Contact Information</h2>
+            <p><strong>Email:</strong> kavyanaik48@gmail.com</p>
+            <p><strong>Phone:</strong> +91 6362085979</p>
+            <p><strong>Location:</strong> Hubballi, Karnataka, India</p>
+            <p><strong>LinkedIn:</strong> <a href="#" class="text-link">linkedin.com/in/yourprofile</a></p>
+            <p><strong>GitHub:</strong> <a href="#" class="text-link">github.com/yourusername</a></p>
+        </section>
+
+        <section class="card">
+            <h2>Send a Message</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">enter your name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">enter your email</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div id="formResponse" class="response-msg" style="display: none;"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="2026"></span> Kavya Naik. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
